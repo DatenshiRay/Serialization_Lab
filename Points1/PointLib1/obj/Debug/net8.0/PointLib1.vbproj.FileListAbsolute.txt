@@ -1,0 +1,11 @@
+C:\Users\suber\source\repos\Points1\PointLib1\bin\Debug\net8.0\PointLib1.deps.json
+C:\Users\suber\source\repos\Points1\PointLib1\bin\Debug\net8.0\PointLib1.dll
+C:\Users\suber\source\repos\Points1\PointLib1\bin\Debug\net8.0\PointLib1.pdb
+C:\Users\suber\source\repos\Points1\PointLib1\obj\Debug\net8.0\PointLib1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\suber\source\repos\Points1\PointLib1\obj\Debug\net8.0\PointLib1.AssemblyInfoInputs.cache
+C:\Users\suber\source\repos\Points1\PointLib1\obj\Debug\net8.0\PointLib1.AssemblyInfo.vb
+C:\Users\suber\source\repos\Points1\PointLib1\obj\Debug\net8.0\PointLib1.vbproj.CoreCompileInputs.cache
+C:\Users\suber\source\repos\Points1\PointLib1\obj\Debug\net8.0\PointLib1.dll
+C:\Users\suber\source\repos\Points1\PointLib1\obj\Debug\net8.0\refint\PointLib1.dll
+C:\Users\suber\source\repos\Points1\PointLib1\obj\Debug\net8.0\PointLib1.pdb
+C:\Users\suber\source\repos\Points1\PointLib1\obj\Debug\net8.0\ref\PointLib1.dll
